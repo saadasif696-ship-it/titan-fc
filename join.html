@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Titan XI — Admissions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="join-page">
+
+    <!-- ============ PAGE TRANSITION OVERLAY ============ -->
+    <div class="page-transition" id="pageTransition"></div>
+
+    <!-- ============ CUSTOM CURSOR ============ -->
+    <div id="cursor-dot"></div>
+    <div id="cursor-outline"></div>
+
+    <!-- ============ FLOATING DECORATIONS ============ -->
+    <div class="floating-shape shape-1">⚽</div>
+    <div class="floating-shape shape-2">⚽</div>
+    <div class="floating-shape shape-3">⚽</div>
+
+    <!-- ============ NAVBAR ============ -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">TITAN <span>XI</span></a>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#stats">Stats</a></li>
+                    <li><a href="index.html#squad">Squad</a></li>
+                    <li><a href="index.html#contact" class="active">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ============ JOIN FORM SECTION ============ -->
+    <section class="join-section">
+        <div class="join-bg-overlay"></div>
+        <div class="container">
+            <div class="join-header">
+                <h1 class="section-title">Join <span>Titan XI</span></h1>
+                <p class="section-sub">Fill out the form below and take the first step toward wearing the red and black.</p>
+            </div>
+
+            <div class="join-form-wrapper glass-card">
+                <form id="joinForm" novalidate>
+                    <div class="form-group">
+                        <div class="input-field">
+                            <input type="email" id="email" required autocomplete="email">
+                            <label for="email">Email Address</label>
+                            <span class="input-focus-line"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="input-field">
+                            <input type="tel" id="phone" required autocomplete="tel" pattern="[0-9+\-\s()]{7,20}">
+                            <label for="phone">Contact Number</label>
+                            <span class="input-focus-line"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="input-field">
+                            <input type="date" id="dob" required>
+                            <label for="dob" class="label-date">Date of Birth</label>
+                            <span class="input-focus-line"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <div class="input-field textarea-field">
+                            <textarea id="positionDesc" required rows="5"></textarea>
+                            <label for="positionDesc">Position & What You Bring to the Team</label>
+                            <span class="input-focus-line"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary pulse-btn btn-submit">
+                            <span class="btn-text">Submit Application</span>
+                            <span class="btn-loader"></span>
+                        </button>
+                    </div>
+                </form>
+
+                <div class="join-footer-links">
+                    <a href="index.html" class="btn btn-outline" data-transition>← Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SUCCESS POPUP ============ -->
+    <div class="success-popup" id="successPopup">
+        <div class="success-popup-inner glass-card">
+            <div class="success-icon">✓</div>
+            <h2>Application Submitted!</h2>
+            <p>Your application has been sent to <strong>Titan XI</strong>. Our scouts will review it and get back to you soon.</p>
+            <button class="btn btn-primary" id="closePopup">Great!</button>
+        </div>
+    </div>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 <strong>Titan XI</strong>. All rights reserved. <span class="footer-motto">Red. Black. Glory.</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

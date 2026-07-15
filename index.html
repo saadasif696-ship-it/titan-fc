@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titan XI — Football Club</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============ PAGE TRANSITION OVERLAY ============ -->
+    <div class="page-transition" id="pageTransition"></div>
+
+    <!-- ============ PRELOADER ============ -->
+    <div id="preloader">
+        <div class="preloader-ring"></div>
+        <div class="preloader-text">TITAN XI</div>
+    </div>
+
+    <!-- ============ CUSTOM CURSOR ============ -->
+    <div id="cursor-dot"></div>
+    <div id="cursor-outline"></div>
+
+    <!-- ============ FLOATING DECORATIONS ============ -->
+    <div class="floating-shape shape-1">⚽</div>
+    <div class="floating-shape shape-2">⚽</div>
+    <div class="floating-shape shape-3">⚽</div>
+
+    <!-- ============ NAVBAR ============ -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">TITAN <span>XI</span></a>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html#hero" class="active">Home</a></li>
+                    <li><a href="index.html#stats">Stats</a></li>
+                    <li><a href="index.html#squad">Squad</a></li>
+                    <li><a href="index.html#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- ============ HERO SECTION ============ -->
+    <section id="hero" class="hero">
+        <canvas id="particleCanvas"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content glass-card">
+            <p class="hero-badge">⚽ Titan Football Club</p>
+            <h1 id="typing-target"></h1>
+            <p class="hero-sub gradient-text">Built on Grit. Driven by Glory.</p>
+            <p class="hero-desc">Step onto the pitch with the most relentless eleven in the league. We don't just play — we conquer.</p>
+            <div class="hero-actions">
+                <a href="index.html#squad" class="btn btn-primary pulse-btn">Meet the Squad</a>
+                <a href="index.html#stats" class="btn btn-outline">Our Stats</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ STATS SECTION ============ -->
+    <section id="stats" class="stats-section">
+        <div class="container">
+            <h2 class="section-title">Club <span>Statistics</span></h2>
+            <div class="stats-grid">
+                <div class="stat-card glass-card">
+                    <div class="stat-icon">⚽</div>
+                    <div class="stat-number" data-target="127">0</div>
+                    <div class="stat-label">Goals Scored</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-icon">🏆</div>
+                    <div class="stat-number" data-target="89">0</div>
+                    <div class="stat-label">Matches Won</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-icon">🧤</div>
+                    <div class="stat-number" data-target="54">0</div>
+                    <div class="stat-label">Clean Sheets</div>
+                </div>
+                <div class="stat-card glass-card">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-number" data-target="11">0</div>
+                    <div class="stat-label">Titan XI</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ SQUAD SECTION ============ -->
+    <section id="squad" class="squad-section">
+        <div class="container">
+            <h2 class="section-title">The <span>Squad</span></h2>
+            <p class="section-sub">The eleven warriors who bleed red and black for the badge.</p>
+
+            <!-- Attackers -->
+            <h3 class="position-heading"><span class="position-line"></span> Attackers <span class="position-line"></span></h3>
+            <div class="squad-grid">
+                <div class="player-card glass-card reveal" data-player="Umar">
+                    <img src="images/umar.imaage.jpeg" alt="Umar" class="player-img" loading="lazy">
+                    <div class="player-info">
+                        <h4>Umar</h4>
+                        <span class="player-pos">Striker</span>
+                        <p>A predator in the box with ice in his veins. Umar turns half-chances into match-winning goals — defenders hate him, fans adore him.</p>
+                    </div>
+                </div>
+                <div class="player-card glass-card reveal" data-player="Hassan">
+                    <div class="player-number">11</div>
+                    <div class="player-info">
+                        <h4>Hassan</h4>
+                        <span class="player-pos">Left Wing</span>
+                        <p>Blistering pace and silky dribbling make Hassan a nightmare on the flank. He leaves full-backs in the dust and delivers venomous crosses.</p>
+                    </div>
+                </div>
+                <div class="player-card glass-card reveal" data-player="Aayan">
+                    <div class="player-number">07</div>
+                    <div class="player-info">
+                        <h4>Aayan</h4>
+                        <span class="player-pos">Right Wing</span>
+                        <p>Skill, flair, and an eye for goal. Aayan cuts inside with devastating precision and bends shots into the top corner like it's routine.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Midfielders -->
+            <h3 class="position-heading"><span class="position-line"></span> Midfielders <span class="position-line"></span></h3>
+            <div class="squad-grid">
+                <div class="player-card glass-card reveal" data-player="Arham">
+                    <div class="player-number">10</div>
+                    <div class="player-info">
+                        <h4>Arham</h4>
+                        <span class="player-pos">CAM</span>
+                        <p>The architect of every attack. Arham's vision is unmatched — he orchestrates play with defence-splitting passes and silky close control.</p>
+                    </div>
+                </div>
+                <div class="player-card glass-card reveal" data-player="Ebad">
+                    <img src="images/WhatsApp Image 2026-07-07 at 12.59.50 PM (1).jpeg" alt="Ebad" class="player-img" loading="lazy">
+                    <div class="player-info">
+                        <h4>Ebad</h4>
+                        <span class="player-pos">CM</span>
+                        <p>A box-to-box engine who never stops running. Ebad wins every 50-50, dictates the tempo, and arrives late in the box to score screamers.</p>
+                    </div>
+                </div>
+                <div class="player-card glass-card reveal" data-player="Abdullah">
+                    <div class="player-number">08</div>
+                    <div class="player-info">
+                        <h4>Abdullah</h4>
+                        <span class="player-pos">CM</span>
+                        <p>Elegant on the ball, ruthless off it. Abdullah controls the midfield with composure beyond his years and pings passes across the pitch at will.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Defenders -->
+            <h3 class="position-heading"><span class="position-line"></span> Defenders <span class="position-line"></span></h3>
+            <div class="squad-grid">
+                <div class="player-card glass-card reveal" data-player="Shamik">
+                    <img src="images/shamik.img.jpeg" alt="Shamik" class="player-img" loading="lazy">
+                    <div class="player-info">
+                        <h4>Shamik</h4>
+                        <span class="player-pos">CB</span>
+                        <p>The commanding wall at the back. Shamik reads the game like a chess grandmaster and puts his body on the line in every tackle.</p>
+                    </div>
+                </div>
+                <div class="player-card glass-card reveal" data-player="Muhib">
+                    <div class="player-number">05</div>
+                    <div class="player-info">
+                        <h4>Muhib</h4>
+                        <span class="player-pos">CB</span>
+                        <p>Rock-solid and aerially dominant. Muhib wins everything in the air and his last-ditch tackles have saved countless certain goals.</p>
+                    </div>
+                </div>
+                <div class="player-card glass-card reveal" data-player="Rohan">
+                    <div class="player-number">02</div>
+                    <div class="player-info">
+                        <h4>Rohan</h4>
+                        <span class="player-pos">RB</span>
+                        <p>An endless engine on the right flank. Rohan bombs forward with overlapping runs but never forgets his defensive duties — the complete full-back.</p>
+                    </div>
+                </div>
+                <div class="player-card glass-card reveal" data-player="Wasi">
+                    <div class="player-number">03</div>
+                    <div class="player-info">
+                        <h4>Wasi</h4>
+                        <span class="player-pos">LB</span>
+                        <p>Tough as nails and technically gifted. Wasi locks down the left side, shutting down wingers with crunching tackles and precise interceptions.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Goalkeeper -->
+            <h3 class="position-heading"><span class="position-line"></span> Goalkeeper <span class="position-line"></span></h3>
+            <div class="squad-grid">
+                <div class="player-card glass-card reveal" data-player="Asad">
+                    <div class="player-number">01</div>
+                    <div class="player-info">
+                        <h4>Asad</h4>
+                        <span class="player-pos">GK</span>
+                        <p>The last line of defence and the first voice of command. Asad's reflexes are supernatural — he pulls off saves that defy physics and keeps clean sheets for fun.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ CONTACT / CTA SECTION ============ -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-card glass-card">
+                <h2>Ready to Join <span>Titan XI</span>?</h2>
+                <p>Whether you're a fan, a scout, or the next star — we want to hear from you.</p>
+                <a href="join.html" class="btn btn-primary pulse-btn" data-transition>Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 <strong>Titan XI</strong>. All rights reserved. <span class="footer-motto">Red. Black. Glory.</span></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
